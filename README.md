@@ -60,7 +60,7 @@ For more information on using the Angular CLI, including detailed command refere
 
 ## Create component => 
 ng g c <the component name>
-erDiagram
+```mermaid
 flowchart LR
     subgraph UI[Presentation Layer]
         A1[Hotel Owner Portal]
@@ -100,3 +100,4 @@ flowchart LR
 
     UI --> API --> Services --> Data
     Services --> Infra
+```
