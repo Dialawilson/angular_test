@@ -1,0 +1,15 @@
+<p>product works!</p>
+<!-- working with pipes -->
+<h1>amount | {{date}}</h1>
+<div class="flex gap-4">
+    <form action="">
+        <input type="text" placeholder="title" name="" (input)="onNameChange($event.target.value)" id="">
+        <input type="number" placeholder="Amount" name="" (input)="onAmountChange($event.target.value)" id="">
+        <input type="date" placeholder="Date" name="" (input)="onDateChange($event.target.value)" id="">
+    </form>
+    <div>
+        <p>name | {{title | titlecase}}</p>
+        <p>amount | {{amount | currency:'USD'}}</p>
+        <p>date | {{date | date:'fullDate'}}</p>
+    </div>
+</div>

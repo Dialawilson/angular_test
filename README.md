@@ -57,3 +57,46 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+## Create component => 
+ng g c <the component name>
+
+flowchart LR
+    subgraph UI[Presentation Layer]
+        A1[Hotel Owner Portal]
+        A2[Property Owner Portal]
+        A3[Agent Portal]
+        A4[Traveler Marketplace]
+        A5[Food Ordering UI]
+    end
+
+    subgraph API[API Gateway Layer]
+        G1[NestJS Controllers]
+        G2[Auth Guards & Interceptors]
+    end
+
+    subgraph Services[Service Layer]
+        S1[Hotel Service]
+        S2[Inventory Service]
+        S3[F&B Service]
+        S4[Property Marketplace Service]
+        S5[Agent Service]
+        S6[Sales Service]
+        S7[Notification Service]
+    end
+
+    subgraph Data[Data Access Layer]
+        D1[TypeORM/Prisma Repositories]
+        D2[PostgreSQL DB]
+    end
+
+    subgraph Infra[Infrastructure Layer]
+        I1[Paystack Payment Gateway]
+        I2[Google Maps API]
+        I3[Gmail API]
+        I4[Redis + BullMQ]
+        I5[Google Cloud Storage]
+    end
+
+    UI --> API --> Services --> Data
+    Services --> Infra
