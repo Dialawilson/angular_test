@@ -60,7 +60,7 @@ For more information on using the Angular CLI, including detailed command refere
 
 ## Create component => 
 ng g c <the component name>
-
+erDiagram
 flowchart LR
     subgraph UI[Presentation Layer]
         A1[Hotel Owner Portal]
